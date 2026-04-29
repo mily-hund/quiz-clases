@@ -1,0 +1,1 @@
+Este es el readme del quizz, es un programa del juego de Black Jack, hay un dealer y el jugador, se empieza con 2 cartas y se va pidiendo hasta que el jugador se plata o se pasa de 21, de ahi el dealer pide y se mira quien gana
